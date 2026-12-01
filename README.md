@@ -8,7 +8,7 @@ _  /___/  __/ /_/ /_  / / / /_/ / _  /   / /_/ /
 /_____/\___/\__,_/ /_/ /_/\__,_/  /_/    \____/
 </pre>
 
-<strong><code>Software Engineer · iOS · Cloud · AI</code></strong>
+<strong><code>Software Engineer · Applied AI</code></strong>
 
 <p align="center">
   <img src="https://i.pinimg.com/originals/d1/de/5a/d1de5ab789284bc7f6a8988bc4756989.gif" />
